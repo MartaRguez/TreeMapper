@@ -17,8 +17,8 @@ The pipeline combines three ideas:
 ## Example
 
 <p align="center">
-  <img src="assets/before.png" alt="Raw LiDAR point cloud" width="45%">
-  <img src="assets/after.png"  alt="Points coloured by tree id" width="45%">
+  <img src="assets/before.png" alt="Raw LiDAR point cloud" width="49%">
+  <img src="assets/results_treemapper.png"  alt="Points coloured by tree id" width="49%">
 </p>
 <p align="center"><em>Left: input cloud. Right: per-tree segmentation.</em></p>
 
@@ -74,7 +74,7 @@ At runtime, an `output/` directory is created containing the generated CSVs (vox
 Requires Python 3.10+.
 
 ```bash
-git clone https://github.com/<your-username>/TreeMapper.git
+git clone https://github.com/MartaRguez/TreeMapper.git
 cd TreeMapper
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -139,18 +139,3 @@ Run `python -m treemapper.main --help` for the full list.
 ## License
 
 Released under the MIT License — see [`LICENSE`](./LICENSE).
-
----
-
-## Citation
-
-If you use this code in academic work, please cite:
-
-```bibtex
-@misc{treemapper,
-  author = {<Your Name>},
-  title  = {TreeMapper: Individual tree segmentation via the Mapper algorithm},
-  year   = {2026},
-  howpublished = {\url{https://github.com/<your-username>/TreeMapper}}
-}
-```
