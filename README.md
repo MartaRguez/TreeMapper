@@ -1,10 +1,10 @@
 # TreeMapper
-
 ![Python](https://img.shields.io/badge/python-3.10+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-tfg%20project-orange)
 
-> Individual tree segmentation from LiDAR point clouds using the Mapper algorithm from topological data analysis.
+*Developed in collaboration with [iuFOR](https://iufor.uva.es/) — the Sustainable Forest Management Research Institute of the University of Valladolid (UVa).*
+
 
 TreeMapper is the implementation accompanying my final project in Statistics. Given a `.las` point cloud of a forest plot, it identifies each tree as a separate cluster of points, even when their crowns are intertwined.
 
@@ -139,3 +139,9 @@ Run `python -m treemapper.main --help` for the full list.
 ## License
 
 Released under the MIT License — see [`LICENSE`](./LICENSE).
+
+---
+
+## Acknowledgements
+
+This project was developed in collaboration with [iuFOR](https://iufor.uva.es/), the Sustainable Forest Management Research Institute of the University of Valladolid. I'm deeply grateful for the opportunity, for the guidance throughout the project, and for the chance to work alongside such a dedicated team — their expertise and the LiDAR data they provided made this work possible. 
