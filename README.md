@@ -1,7 +1,7 @@
 # TreeMapper
 ![Python](https://img.shields.io/badge/python-3.10+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-tfg%20project-orange)
+![Status](https://img.shields.io/badge/status-bachelor's%20thesis-orange)
 
 *Developed in collaboration with [iuFOR](https://iufor.uva.es/) — the Sustainable Forest Management Research Institute of the University of Valladolid (UVa).*
 
